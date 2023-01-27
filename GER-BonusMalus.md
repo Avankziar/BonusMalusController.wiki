@@ -1,5 +1,5 @@
 # How to register a Boni/Mali
-Um einen Bonus/Malus zu registrieren/erstellen geht nur über die das Interface BonusMalus in der IFH-Anbindung.
+Um einen Bonus/Malus zu registrieren/erstellen geht nur über die das [Interface BonusMalus](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/ifh/general/bonusmalus/BonusMalus.java) in der IFH-Anbindung.
 Dort gibt es die Methode:
 ```
 public boolean register(String bonusMalusName, String displayBonusMalusName, 
@@ -22,5 +22,43 @@ boolean isBooleanBonusMalus, BonusMalusType bonusMalusType, String...bonusMalusE
 ```
 Diese Methode registriert von externen Plugins ihre Bonus/Malus.
 
-## Register via Command
+# Add a Bonus/Malus
+Um einen Bonus/Malus einem Spieler hinzuzufügen gibt es zwei Wege. Einmal wieder über das[Interface BonusMalus](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/ifh/general/bonusmalus/BonusMalus.java) in der IFH-Anbindung oder über dem BMC Befehl.<br>
+Hier noch kurz eine Anmerkung: Ob ein Wert als Bonus oder als Malus zählt, muss man sich vorstellen, in welche Richtung der Wert einen positiven Einfluss auf den Spieler hat.<br>
+Bsp. Bei Homes ist es immer positiv mehr davon zu haben. Deshalb BonusMalusType.UP (Also positiv nach oben). Heißt also in diesem Beispiel dass alle additiven Werte über 0 sind positiv. Alle unter 0 sind negativ. Bei multiplikative Werte sind alles über 1.0 positiv und alles unter 1.0 negativ.<br>
+Dagegen ist es immer positiv weniger Steuern zu zahlen. Deshalb BonusMalusType.DOWN (Also positiv nach unten). Heißt also in diesem Beispiel dass alle additiven Werte über 0 sind negativ. Alle unter 0 sind positiv. Bei multiplikative Werte sind alles über 1.0 negativ und alles unter 1.0 positiv.
+
+## Via Interface
+Im Interface gibt es 2 Methoden um eine Bonus/Malus einem Spieler hinzufügen.<br>
+Die eine Methode fügt einen additiven und die andere einen multiplikativen Bonus/Malus hinzu.
+```
+public void addAdditionFactor(UUID uuid, String bonusMalusName,	double value, String reason, String displayReason,
+			String server, String world, Long duration);
+
+public void addMultiplicationFactor(UUID uuid, String bonusMalusName, double value, String internReason, String displayReason,
+			String server, String world, Long duration);
+
+@param uuid, ist die UUID des Spielers.
+
+@param bonusMalusName, ist der Bonus/Malus interne Name.
+
+@param value, ist der Wert welchem den Spieler additiv oder multiplikativ hinzugefügt werden soll. (Je nach genutzer Methode).
+
+@param internReason, ist ein Wort oder Satz, welcher intern genutzt wird um zu determinieren, warum der Spieler diesen Wert bekommen hat.
+  Dieser sollte sehr einzigartig sein und sich durch gewisse Wiederholungen einfach zu unterscheiden um was es sich handelt.
+  Bspw.: quest:kill_npc_y oder anderes.
+
+@param displayReason, ist ein Wort oder Satz, welcher zu besseren Anzeige im Chat etc. genutzt wird.
+  Bspw: Du hast den fiesen Schuft Y ausgeschaltet.
+
+@param server, ist eine Variable, die man setzten kann, wenn man möchte, dass dieser Wert nur auf einem bestimmen Server aktiv ist.
+  Diese Variable muss aber auch gesetzt werden, wenn man die Variable "world" angibt.
+
+@param world, ist eine Variable, die man setzten kann, wenn man möchte, dass dieser Wert nur auf einer speziellen Welt aktiv ist.
+
+@param duration, ist eine Zahl, welche definiert wie lange der Wert aktiv sein soll. Ist diese Variable null oder der Wert dahinter kleiner als 1,
+  dann wird dieser Wert als permanenter Wert definiert.
+```
+
+## Via Command
 Um einen 
