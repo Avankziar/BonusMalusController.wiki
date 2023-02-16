@@ -86,7 +86,8 @@ To get a Boni/Mali via a command, there is the supplied command from BMC. This i
 <0/dd-HH:mm> defines, with value 0 if it is a permanent bonus/mali or with the format how long the value will last. 
   As an example 365-00:00 is exactly 1 year.
 
-<internreason> defines in one word why the player received the bonus/mali. Keep in mind that this reason is for everything internal. For example, if you want to delete this bonus/mali again.
+<internreason> defines in one word why the player received the bonus/mali. Keep in mind that this reason is for everything internal. 
+  For example, if you want to delete this bonus/mali again.
 
 <Reason...> defines why the player received this bonus/mali. This text of several words is the reason displayed later. Can also contain colors.
 ```
