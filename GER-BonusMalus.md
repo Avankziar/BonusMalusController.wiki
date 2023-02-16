@@ -70,17 +70,28 @@ Um einen Boni/Mali über einen Befehl zu erhalten gibt es den mitgelieferten Bef
 
 <BonusMalus> beschreibt den internen Namen, unter den die eigentlichen Boni/Mali dann vermerkt sind.
 
-<Spieler> ist der Spieler, welcher der Boni/Mali bekommt. Der Spieler muss nicht online sein. Er muss aber auf dem Spieler schon mal gespielt haben.
+<Spieler> ist der Spieler, welcher der Boni/Mali bekommt. Der Spieler muss nicht online sein. 
+  Er muss aber auf dem Spieler schon mal gespielt haben.
 
-<global/server:servername/world:servername:weltname> beschreibt unter welchem "Ort" der Boni/Mali gespeichert ist. Anzumerken sei, dass alle immer alle globalen Wert gelten. Server gelten nur, wenn man auf dem Server sich befindet. Und bei der world gilt nur, wenn man sich auf dem Server und der jeweiligen Welt befindet. Alle Werte werden natürlich zusammen gerechnet die gepasst haben. Heißt bei dem Befehl muss entweder <global>, <server:servername> oder <world:servername:weltname> stehen. Dabei die servernamen und weltennamen natürlich sollten durch die eigentlichen Namen ersetzt werden.
+<global/server:servername/world:servername:weltname> beschreibt unter welchem "Ort" der Boni/Mali gespeichert ist. 
+  Anzumerken sei, dass alle immer alle globalen Wert gelten. Server gelten nur, wenn man auf dem Server sich befindet. 
+  Und bei der world gilt nur, wenn man sich auf dem Server und der jeweiligen Welt befindet. 
+  Alle Werte werden natürlich zusammen gerechnet die gepasst haben. Heißt bei dem Befehl muss entweder <global>, 
+  <server:servername> oder <world:servername:weltname> stehen. 
+  Dabei die servernamen und weltennamen natürlich sollten durch die eigentlichen Namen ersetzt werden.
 
-<Wert> ist der eigentliche numerische Wert. Dabei sei anzumerken, sollte es sich um einen multiplikativen Wert handeln, so ist alles ÜBER 1.0, ein sich erhöhender Wert. Bedeutet, sollte man sowas wie +10% sich vorstellen, ist das der Wert 1.1, nicht 0.1!
+<Wert> ist der eigentliche numerische Wert. 
+  Dabei sei anzumerken, sollte es sich um einen multiplikativen Wert handeln, so ist alles ÜBER 1.0, ein sich erhöhender Wert. 
+  Bedeutet, sollte man sowas wie +10% sich vorstellen, ist das der Wert 1.1, nicht 0.1!
 
 <ADDITION/MULTIPLICATION> setzt um welche Mathematische Operation es sich handelt.
 
-<0/dd-HH:mm> definiert, mit Wert 0 ob es ein permanenter Boni/Mali ist oder mit dem Format wielange der Wert noch hält. Als Beispiel 365-00:00 ist genau 1 Jahr.
+<0/dd-HH:mm> definiert, mit Wert 0 ob es ein permanenter Boni/Mali ist oder mit dem Format wielange der Wert noch hält. 
+  Als Beispiel 365-00:00 ist genau 1 Jahr.
 
-<internreason> definiert in einem Wort, warum der Spieler den Boni/Mali erhalten hat. Bedenkt, dass dieser Grund für alles Interne gedacht ist. Bspw. wenn man diesen Boni/Mali wieder löschen möchte.
+<internreason> definiert in einem Wort, warum der Spieler den Boni/Mali erhalten hat. 
+  Bedenkt, dass dieser Grund für alles Interne gedacht ist. Bspw. wenn man diesen Boni/Mali wieder löschen möchte.
 
-<Grund...> definiert, warum der Spieler diesen Boni/Mali erhalten hat. Dieser Text aus mehreren Wörter ist der später dargestellte Grund. Kann auch Farben enthalten.
+<Grund...> definiert, warum der Spieler diesen Boni/Mali erhalten hat. 
+  Dieser Text aus mehreren Wörter ist der später dargestellte Grund. Kann auch Farben enthalten.
 ```
