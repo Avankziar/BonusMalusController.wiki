@@ -72,13 +72,19 @@ To get a Boni/Mali via a command, there is the supplied command from BMC. This i
 
 <Player> is the player who gets the bonus/malus. The player does not have to be online. But he must have played on the player before.
 
-<global/server:servername/world:servername:worldname> describes under which "location" the bonus/mali is stored. It should be noted that all always apply all global value. Server applies only if you are on the server. And with the world applies only if one is on the server and the respective world. All values are of course calculated together that fit. This means that the command must contain either <global>, <server:servername> or <world:servername:worldname>. Thereby the servernames and worldnames of course should be replaced by the actual names.
+<global/server:servername/world:servername:worldname> describes under which "location" the bonus/mali is stored. 
+  It should be noted that all always apply all global value. Server applies only if you are on the server. 
+  And with the world applies only if one is on the server and the respective world. All values are of course calculated together that fit. 
+  This means that the command must contain either <global>, <server:servername> or <world:servername:worldname>. 
+  Thereby the servernames and worldnames of course should be replaced by the actual names.
 
-<value> is the actual numeric value. It should be noted, should this be a multiplicative value, anything ABOVE 1.0, is an increasing value. Meaning, should you imagine something like +10%, that is the value 1.1, not 0.1!
+<value> is the actual numeric value. It should be noted, should this be a multiplicative value, anything ABOVE 1.0, is an increasing value. 
+  Meaning, should you imagine something like +10%, that is the value 1.1, not 0.1!
 
 <ADDITION/MULTIPLICATION> sets which mathematical operation it is.
 
-<0/dd-HH:mm> defines, with value 0 if it is a permanent bonus/mali or with the format how long the value will last. As an example 365-00:00 is exactly 1 year.
+<0/dd-HH:mm> defines, with value 0 if it is a permanent bonus/mali or with the format how long the value will last. 
+  As an example 365-00:00 is exactly 1 year.
 
 <internreason> defines in one word why the player received the bonus/mali. Keep in mind that this reason is for everything internal. For example, if you want to delete this bonus/mali again.
 
