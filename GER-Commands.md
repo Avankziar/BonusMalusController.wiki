@@ -14,7 +14,7 @@ Bei Befehlen werden immer Zeichen eingesetzt um Zustände zu beschreiben. Hier f
 |Benutzung|Beschreibung|
 |---------|---------|
 |/bmc|InfoBefehl für alle Befehle des BMC Plugins, welche man selbst die Permission für hat.|
-|/bmc add &lt;BonusMalus&gt; &lt;Spieler&gt; &lt;global/server:servername/world:servername:weltname&gt; &lt;Wert&gt; &lt;ADDITION/MULTIPLICATION&gt; &lt;0/dd-HH:mm&gt; &lt;Grund...&gt;|Fügt dem angegeben Spieler einen Bonus/Malus hinzu.|
+|/bmc add &lt;BonusMalus&gt; &lt;Spieler&gt; &lt;global/server:servername/world:servername:weltname&gt; &lt;Wert&gt; &lt;ADDITION/MULTIPLICATION&gt; &lt;0/dd-HH:mm&gt; &lt;Interner Grund&gt; &lt;Grund...&gt;|Fügt dem angegeben Spieler einen Bonus/Malus hinzu.|
 |/bmc boni [Seite] [Spielername] [global/server/world]|Listet alle aktiven Boni/Mali des Spielers mit Hovererklärung auf.|
 |/bmc registered [Seite]|Listet alle Pluginbasierende registrierte Boni/Mali auf.|
-|/bmc remove <BonusMalus> <Spieler> <Grund...>|Entfernt dem angegeben Spieler einen Bonus/Malus.|
+|/bmc remove &lt;BonusMalus&gt;&lt;Spieler&gt; &lt;Interner Grund&gt;|Entfernt dem angegeben Spieler einen Bonus/Malus.|
