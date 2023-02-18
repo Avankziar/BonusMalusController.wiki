@@ -5,17 +5,13 @@ A bonus or malus is a numeric value, which is applied additive, substrative, mul
 To register/create a bonus/malus is only possible via the [Interface BonusMalus](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/ifh/general/bonusmalus/BonusMalus.java) in the IFH connection.
 There is the method:
 ```
-public boolean register(String bonusMalusName, String displayBonusMalusName, 
-boolean isBooleanBonusMalus, bonusMalusType bonusMalusType, String...bonusMalusExplanation)
+public boolean register(String bonusMalusName, String displayBonusMalusName, bonusMalusType bonusMalusType, String...bonusMalusExplanation)
 
 @param bonusMalusName, is the internal name of the BonusMalus. 
-  It is best to build it up like this 'pluginname.toLowerCase():<The actual bonus/malus name>'
+  It is best to build it up like this 'pluginname.toLowerCase()-<The actual bonus/malus name>'
 
 @param displayBonusMalusName, is the text which will be displayed in the chat. 
   This can also consist of a small sentence if one word is not enough.
-
-@param isBooleanBonusMalus, defines if the bonus/penalty to be registered is a truth value.
-  This is interesting, if you have bonus/malus, which must only output "Yes/No". E.g. to allow certain commands etc.
 
 @param bonusMalusType, defines in which direction the registering value is positive or negative.
   Ex. For homes it is always positive to have more of them. Therefore BonusMalusType.UP (So positive upwards).
