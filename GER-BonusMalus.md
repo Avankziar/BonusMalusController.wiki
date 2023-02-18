@@ -1,7 +1,7 @@
-# What is a Boni/Mali
+# Was ist ein Boni/Mali
 Ein Bonus oder Malus ist ein numerischer Wert, welcher additiv, substrativ, multiplikativ oder divdierend auf einen bereits vorhandenen numerischen Wert angewendet wird. In dem Plugin BMC wird vorallem zwischen additiven und multiplikativen Werten unterschieden, da additive Werte auch negativ sein können und multiplikative Werte kleiner als 1.0 sein können, kann man dadurch die anderen 2 Grundrechenarten ebenfalls abdecken. BMC ist streng genommen ein zentraler Ort, wo alle Boni/Mali abgelegt werden um dann, bei einer Abfrage auf den mitgelieferten Grundwert angewendet werden kann. Das Resultat ergibt dann den Endwert. Anwendungsfälle können die Anzahl von Homes sein oder eine Senkung/Erhöhung irgendwelcher Steuern etc. Quasi alles, was sich numerisch erfassen lässt, kann mit BMC erfasst und somit auch verändert werden.
 
-# How to register a Boni/Mali
+# Wie registriert man einen Boni/Mali
 Um einen Bonus/Malus zu registrieren/erstellen geht nur über die das [Interface BonusMalus](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/ifh/general/bonusmalus/BonusMalus.java) in der IFH-Anbindung.
 Dort gibt es die Methode:
 ```
@@ -25,7 +25,7 @@ boolean isBooleanBonusMalus, BonusMalusType bonusMalusType, String...bonusMalusE
 ```
 Diese Methode registriert von externen Plugins ihre Bonus/Malus.
 
-# Add a Bonus/Malus
+# Hinzufügen eines Bonus/Malus
 Um einen Bonus/Malus einem Spieler hinzuzufügen gibt es zwei Wege. Einmal wieder über das[Interface BonusMalus](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/ifh/general/bonusmalus/BonusMalus.java) in der IFH-Anbindung oder über dem BMC Befehl.<br>
 Hier noch kurz eine Anmerkung: Ob ein Wert als Bonus oder als Malus zählt, muss man sich vorstellen, in welche Richtung der Wert einen positiven Einfluss auf den Spieler hat.<br>
 Bsp. Bei Homes ist es immer positiv mehr davon zu haben. Deshalb BonusMalusType.UP (Also positiv nach oben). Heißt also in diesem Beispiel dass alle additiven Werte über 0 sind positiv. Alle unter 0 sind negativ. Bei multiplikative Werte sind alles über 1.0 positiv und alles unter 1.0 negativ.<br>
